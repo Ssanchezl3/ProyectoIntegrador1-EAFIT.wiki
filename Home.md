@@ -1,155 +1,131 @@
-Welcome to the ProyectoIntegrador1-EAFIT wiki!
-
-
-
+**Welcome to the ProyectoIntegrador1-EAFIT Wiki!**
 1. Introduction
 
 1.1. Purpose
-El propósito de esta aplicación es facilitar la comercialización de productos agrícolas y la subasta de ganado, actuando como un intermediario entre los campesinos y granjeros con franquicias más grandes. La plataforma proporcionará herramientas para gestionar ventas, facilitar la comunicación entre compradores y vendedores, y optimizar los procesos de transporte y logística.
+The purpose of this application is to facilitate the commercialization of agricultural products and livestock auctions, acting as an intermediary between farmers and larger franchises. The platform will provide tools to manage sales, facilitate communication between buyers and sellers, and optimize transportation and logistics processes.
 
 1.2. Scope
-Este software abarcará dos principales funcionalidades:
+This software will cover two main functionalities:
 
-Intermediación en la venta de productos agrícolas
-
-Permitirá que los campesinos registren y publiquen sus productos.
-Los compradores podrán visualizar los productos disponibles y realizar pedidos.
-Se facilitará la logística de entrega mediante coordinación con transportistas.
-Intermediación en subastas de ganado
-
-Se habilitarán subastas en línea para la compra y venta de ganado.
-La aplicación permitirá gestionar pujas en tiempo real.
-Se facilitará la comunicación entre compradores y vendedores.
-Se organizará el transporte del ganado vendido.
-La aplicación beneficiará tanto a pequeños productores como a grandes franquicias, permitiendo mejorar la comercialización y reduciendo intermediarios tradicionales.
+Intermediation in the sale of agricultural products
+Farmers will be able to register and publish their products.
+Buyers will be able to view available products and place orders.
+Delivery logistics will be facilitated through coordination with transporters.
+Intermediation in livestock auctions
+Online auctions will be enabled for buying and selling livestock.
+The application will allow real-time bidding management.
+Communication between buyers and sellers will be facilitated.
+Transportation of sold livestock will be arranged.
+The application will benefit both small producers and large franchises, improving commercialization and reducing traditional intermediaries.
 
 1.3. Product Overview
-1.3.1. Product perspective
-Este sistema se integrará con herramientas externas para la gestión de pagos, logística y comunicación, asegurando que las transacciones sean seguras y eficientes. Además, tendrá interfaces con sistemas de transporte para coordinar la entrega de productos y ganado.
+1.3.1. Product Perspective
+This system will integrate with external tools for payment management, logistics, and communication, ensuring that transactions are secure and efficient. Additionally, it will interface with transportation systems to coordinate the delivery of products and livestock.
 
-1.3.2. Product functions
-Registro de usuarios (campesinos, compradores y transportistas).
-Publicación de productos agrícolas con precios y disponibilidad.
-Gestión de subastas de ganado con pujas en tiempo real.
-Plataforma de mensajería para comunicación entre compradores y vendedores.
-Coordinación logística para la entrega de productos y ganado.
-1.3.3. User characteristics
-Los usuarios de la plataforma incluyen:
+1.3.2. Product Functions
+User registration (farmers, buyers, and transporters).
+Publication of agricultural products with prices and availability.
+Management of livestock auctions with real-time bidding.
+Messaging platform for communication between buyers and sellers.
+Logistics coordination for the delivery of products and livestock.
+1.3.3. User Characteristics
+The platform users include:
 
-Campesinos y pequeños productores con conocimientos básicos en tecnología.
-Compradores y franquicias con experiencia en comercio agrícola.
-Transportistas que facilitarán la entrega de productos y ganado.
-La interfaz será intuitiva para que cualquier usuario pueda utilizar la aplicación sin necesidad de experiencia técnica avanzada.
+Farmers and small producers with basic technology knowledge.
+Buyers and franchises with experience in agricultural trade.
+Transporters who will facilitate the delivery of products and livestock.
+The interface will be intuitive so that any user can use the application without advanced technical experience.
 
 1.3.4. Limitations
-Dependencia de conexión a Internet para el acceso a la plataforma.
-Restricciones logísticas en zonas rurales con difícil acceso.
-Regulaciones gubernamentales sobre la comercialización de ganado y productos agrícolas.
+Dependence on an internet connection to access the platform.
+Logistical restrictions in rural areas with difficult access.
+Government regulations on the commercialization of livestock and agricultural products.
 
 1.4. Definitions
-Subasta: Proceso en el que compradores realizan ofertas por un producto o ganado, y el mejor postor gana.
-Intermediario: Plataforma que facilita la conexión entre vendedores y compradores sin poseer los productos.
-Puja: Oferta realizada por un comprador en una subasta.
-Logística: Planificación y ejecución del transporte de productos o ganado.
+Auction: A process in which buyers place bids for a product or livestock, and the highest bidder wins.
+Intermediary: A platform that facilitates connections between sellers and buyers without owning the products.
+Bid: An offer made by a buyer in an auction.
+Logistics: Planning and execution of the transportation of products or livestock.
 
 2. References
-Normativas de comercialización de productos agrícolas.
-Regulaciones sobre la venta y transporte de ganado.
-Tecnologías de pago en línea.
-Estándares de seguridad en aplicaciones web.
+Agricultural product commercialization regulations.
+Regulations on livestock sales and transportation.
+Online payment technologies.
+Security standards for web applications.
 
-3. Specific requirements
-
-3.1. External interfaces
-Interfaz de usuario: Aplicación web y móvil con navegación intuitiva.
-Interfaz de pago: Integración con pasarelas de pago como PayPal o Stripe.
-Interfaz de mensajería: Chat en tiempo real para comunicación entre usuarios.
-Interfaz de logística: Conexión con servicios de transporte para coordinar entregas.
-
+3. Specific Requirements
+3.1. External Interfaces
+User Interface: Web and mobile application with intuitive navigation.
+Payment Interface: Integration with payment gateways such as PayPal or Stripe.
+Messaging Interface: Real-time chat for user communication.
+Logistics Interface: Connection with transportation services to coordinate deliveries.
 3.2. Functions
-Se definirán al menos 20 requerimientos funcionales, incluyendo:
+At least 20 functional requirements will be defined, including:
 
-Registro y autenticación de usuarios.
-Publicación de productos y gestión de inventario.
-Creación y gestión de subastas.
-Notificaciones en tiempo real para pujas y compras.
-Procesamiento de pagos en línea.
-Coordinación de transporte de productos y ganado.
+User registration and authentication.
+Product publication and inventory management.
+Creation and management of auctions.
+Real-time notifications for bids and purchases.
+Online payment processing.
+Coordination of product and livestock transportation.
 
-3.3. Usability requirements
-Interfaz accesible para usuarios con poca experiencia tecnológica.
-Plataforma optimizada para dispositivos móviles.
-Sistema de soporte y asistencia en línea.
-Integración con asistentes de voz para facilitar su uso.
-Guías interactivas para el registro y uso de la plataforma.
+3.3. Usability Requirements
+Accessible interface for users with little technological experience.
+Platform optimized for mobile devices.
+Online support and assistance system.
+Integration with voice assistants for ease of use.
+Interactive guides for registration and platform usage.
 
-3.4. Performance requirements
-Soporte para al menos 1000 usuarios concurrentes.
-Procesamiento de transacciones en menos de 2 segundos.
-Baja latencia en actualizaciones de pujas en tiempo real.
-Respaldo de datos automático cada 24 horas.
-Disponibilidad del sistema del 99.9%.
+3.4. Performance Requirements
+Support for at least 1,000 concurrent users.
+Transaction processing in less than 2 seconds.
+Low latency in real-time bid updates.
+Automatic data backup every 24 hours.
+System availability of 99.9%.
 
-3.5. Logical database requirements
-Base de datos con estructura relacional para productos, usuarios y transacciones.
-Registro de historial de pujas y compras.
-Integridad referencial entre usuarios, productos y transportistas.
-Encriptación de datos sensibles como credenciales y pagos.
-Políticas de retención de datos por 5 años.
+3.5. Logical Database Requirements
+Relational database structure for products, users, and transactions.
+Record of bid and purchase history.
+Referential integrity between users, products, and transporters.
+Encryption of sensitive data such as credentials and payments.
+Data retention policies for 5 years.
 
-3.6. Design constraints
-Cumplimiento de estándares de seguridad para comercio electrónico.
-Restricciones de compatibilidad con navegadores y dispositivos móviles.
-Dependencia de servicios de terceros para pagos y logística.
+3.6. Design Constraints
+Compliance with security standards for e-commerce.
+Compatibility restrictions with browsers and mobile devices.
+Dependence on third-party services for payments and logistics.
 
+4.0.
+(Video recordings are missing but will be completed within the next day.)
 
-4.0. 
-(Falta el registro de los videos pero se realizara en el lapso de el proximo dia)
-
-5.0
-
-Requerimientos funcionales (FR)
-
-Módulo de Usuarios
-
-FR01 - Registro de usuarios: El sistema debe permitir que campesinos, compradores y transportistas se registren con un correo electrónico y contraseña.
-FR02 - Autenticación de usuarios: Los usuarios deben iniciar sesión con su correo y contraseña, con opción de recuperación de cuenta.
-FR03 - Gestión de perfiles: Los usuarios podrán editar su perfil, incluyendo información personal y preferencias.
-Módulo de Venta de Productos
-FR04 - Publicación de productos: Los campesinos podrán subir información de sus productos, incluyendo nombre, precio, cantidad y descripción.
-FR05 - Catálogo de productos: Los compradores podrán navegar y filtrar productos según categoría, precio y ubicación.
-FR06 - Sistema de pedidos: Los compradores podrán añadir productos a un carrito y generar una orden de compra.
-FR07 - Notificaciones de compra: El sistema enviará notificaciones al vendedor cuando un comprador realice un pedido.
-
-Módulo de Subastas de Ganado
-
-FR08 - Creación de subastas: Los campesinos podrán crear subastas con información del ganado, precio base y duración.
-FR09 - Gestión de pujas en tiempo real: Los compradores podrán hacer ofertas en tiempo real y ver el historial de pujas.
-FR10 - Cierre automático de subastas: La subasta finalizará cuando el tiempo se agote y se notificará al mejor postor.
-FR11 - Confirmación de compra en subasta: Una vez terminada la subasta, el vendedor podrá aceptar o rechazar la venta al mejor postor.
-
-Módulo de Logística y Transporte
-
-FR12 - Registro de transportistas: Los transportistas podrán registrarse y ofrecer servicios de transporte.
-FR13 - Asignación de transportistas: El sistema sugerirá transportistas disponibles para la entrega de productos o ganado.
-FR14 - Seguimiento de entregas: Los usuarios podrán rastrear el estado de la entrega en tiempo real.
-FR15 - Notificaciones de entrega: Se enviarán alertas a compradores y vendedores sobre el estado del transporte.
-
-Módulo de Pagos y Seguridad
-
-FR16 - Integración con pasarelas de pago: El sistema permitirá pagos electrónicos mediante plataformas como PayPal o Stripe.
-FR17 - Generación de facturas: Al completar una compra, se generará automáticamente una factura digital para el comprador y el vendedor.
-FR18 - Protección contra fraudes: Se implementarán medidas de seguridad para evitar transacciones fraudulentas.
-
-Módulo de Comunicación
-
-FR19 - Chat en tiempo real: Los compradores y vendedores podrán comunicarse mediante un sistema de mensajería integrada.
-FR20 - Soporte y asistencia: Se dispondrá de un sistema de soporte donde los usuarios podrán solicitar ayuda o reportar problemas.
-
-- Las reuniones semanales se agendaron con el equipo para los sabados a las 4pm y se dejara registro aqui: 
-
-
-
-
+5.0. Functional Requirements (FR)
+User Module
+FR01 - User Registration: The system must allow farmers, buyers, and transporters to register with an email and password.
+FR02 - User Authentication: Users must log in with their email and password, with an account recovery option.
+FR03 - Profile Management: Users can edit their profile, including personal information and preferences.
+Product Sales Module
+FR04 - Product Publication: Farmers can upload product information, including name, price, quantity, and description.
+FR05 - Product Catalog: Buyers can browse and filter products by category, price, and location.
+FR06 - Order System: Buyers can add products to a cart and generate a purchase order.
+FR07 - Purchase Notifications: The system will send notifications to the seller when a buyer places an order.
+Livestock Auctions Module
+FR08 - Auction Creation: Farmers can create auctions with livestock information, base price, and duration.
+FR09 - Real-Time Bid Management: Buyers can place bids in real-time and view bid history.
+FR10 - Automatic Auction Closing: The auction will end when the time expires, and the highest bidder will be notified.
+FR11 - Auction Purchase Confirmation: Once the auction ends, the seller can accept or reject the sale to the highest bidder.
+Logistics and Transportation Module
+FR12 - Transporter Registration: Transporters can register and offer transportation services.
+FR13 - Transporter Assignment: The system will suggest available transporters for product or livestock delivery.
+FR14 - Delivery Tracking: Users can track the delivery status in real-time.
+FR15 - Delivery Notifications: Alerts will be sent to buyers and sellers about the transportation status.
+Payments and Security Module
+FR16 - Payment Gateway Integration: The system will allow electronic payments through platforms such as PayPal or Stripe.
+FR17 - Invoice Generation: Upon completing a purchase, a digital invoice will be automatically generated for both the buyer and seller.
+FR18 - Fraud Protection: Security measures will be implemented to prevent fraudulent transactions.
+Communication Module
+FR19 - Real-Time Chat: Buyers and sellers can communicate via an integrated messaging system.
+FR20 - Support and Assistance: A support system will be available where users can request help or report issues.
+Additional Notes
+Weekly meetings have been scheduled with the team for Saturdays at 4 PM, and records will be kept here.
 
 
