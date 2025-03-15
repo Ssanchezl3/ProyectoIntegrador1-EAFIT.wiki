@@ -1,6 +1,6 @@
 
 # 📽️ FARMWAY Documentation  
-Welcome to the **FARMWAY** documentation! This system is designed to manage and review movies, allowing users to browse, rate, and comment on films.
+Welcome to the **FARMWAY** documentation! 
 
 ## 📑 Index  
 📌 [1. Project Description](./1.Project_Description)  
