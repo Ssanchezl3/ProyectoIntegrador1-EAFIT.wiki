@@ -31,6 +31,17 @@ o	Review with Santiago how to retrieve and display active auction data.
 o	There are difficulties in how data is being received from the backend to the frontend, requiring API adjustments.
 o	We need to define how to handle real-time updates so that bids are reflected automatically.
 
+Thomas
+• What did I do last week?
+o	Designed the mockups for our system 
+o	Started testing data insertion into the database from the backend.
+
+* What will I do this week?
+o	Implement the logic for registering new bids in the database.
+o	Coordinate with Andru on how the frontend should consume backend data.
+
+* Are there any obstacles?
+o	The integration between the frontend and backend is still unclear and may require adjustments in the data structure.
 
 
 
