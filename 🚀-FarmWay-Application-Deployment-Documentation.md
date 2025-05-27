@@ -55,6 +55,10 @@ You can find all deployment-related images in this folder on GitHub:
 
 [View Deployment Images](https://github.com/Ssanchezl3/ProyectoIntegrador1-EAFIT/tree/main/Deployment%20Images)
 
+And watch this video:
+
+https://youtu.be/YaSvKJNvSg8
+
 
 🎉 Conclusion
 FarmWay offers an intuitive interface combined with powerful backend tools to support agricultural product sales and auctions. This deployment ensures smooth interaction for users and admins alike, while behavior insights maximize engagement and satisfaction.
