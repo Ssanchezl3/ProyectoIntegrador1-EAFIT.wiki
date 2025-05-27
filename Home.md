@@ -10,7 +10,7 @@ Welcome to the **FARMWAY** documentation!
  🎬 [5. Demo Video](./5.Demo_Video)  
  📊 [6. Project Management](./6.Project_Management)  
  📚 [7. Readme File](./7.Readme_File) 
- 📚 [8. Working Project](./Working Project)
+ 📚 [8. Working Project](./Working_Project)
 
 
 ***
